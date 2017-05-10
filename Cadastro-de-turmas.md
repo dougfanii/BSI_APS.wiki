@@ -2,15 +2,14 @@
 {CDU_004 Cadastro de Turmas}
 
 ### DESCRIÇÃO
-{Descrição de caso de uso}
+Efetuar cadastro de turmas no sistema
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretário
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
+2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
 1. {Passo 1}

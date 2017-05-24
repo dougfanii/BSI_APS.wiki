@@ -10,20 +10,20 @@ Efetuar cadastro de alunos no sistema
 ### PRÉ-CONDIÇÕES
 
 1. Ter realizado [CDU_001 Cadastro de Cursos](https://github.com/dougfanii/BSI_APS/wiki/Cadastro-de-Cursos)
-2. Ter realizado [CDU_003 Cadastro de Cursos](https://github.com/dougfanii/BSI_APS/wiki/Cadastro-de-Turmas)
+2. Ter realizado [CDU_003 Cadastro de Turmas](https://github.com/dougfanii/BSI_APS/wiki/Cadastro-de-Turmas)
 
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 
-3. Usuário clica sobre a opção "Cadastro de alunos"
-4. Sistema carrega tela com visualização dos alunos cadastrados.
+3. Usuário clica sobre a opção "Cadastro de Alunos"
+4. Sistema carrega tela com visualização dos Alunos cadastrados.
 5. Usuário clica sobre o ícone "Novo".
-6. Sistema abre Modal com formulário de cadastro de alunos.
-7. Usuário preenche as informações referentes ao aluno.
+6. Sistema abre Modal com formulário de cadastro de Alunos.
+7. Usuário preenche as informações referentes ao Aluno.
 8. Usuário clica sobre botão salvar.
 9. Sistema valida os dados.
 10. Sistema salva as informações no banco de dados.
-11. Sistema notifica usuário de que o cadastro de aluno foi realizado com sucesso.
+11. Sistema notifica usuário de que o cadastro de Aluno foi realizado com sucesso.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 3 - {Passo 1}**
@@ -67,7 +67,7 @@ Efetuar cadastro de alunos no sistema
 8. TelefoneAluno
 
 ### REGRAS DE NEGÓCIO
-1. Campo obrigatórios: Nome do Aluno; Curso; Data de nascimento; Data da Matrícula; E-mail do aluno; Telefone do aluno.
+1. Campo obrigatórios: Nome do Aluno; Curso; Turma; Data de nascimento; Data da Matrícula; E-mail do aluno; Telefone do aluno.
 2. Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados.
 3. Data de nascimento não pode ser maior que a data atual e menor que 01/01/1900.
 4. Data de matrícula não pode ser maior que a data atual.

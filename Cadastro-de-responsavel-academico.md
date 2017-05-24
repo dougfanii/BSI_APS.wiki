@@ -54,7 +54,7 @@ Efetuar cadastro de responsável acadêmico no sistema
 2. Sistema fecha modal.
 
 ### ESTRUTURA DE DADOS
-**Curso**
+**Responsável acadêmico**
 1. IdRespAcad
 2. NomeRespAcad
 3. CpfRespAcad

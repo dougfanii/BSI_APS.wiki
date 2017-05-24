@@ -34,22 +34,28 @@ Efetuar cadastro de cursos no sistema
 1. {Usuário clica em outro local diferente das opções de Cadastro}
 2. {Sistema esconde opções de cadastro}
 
-**Alternativa ao passo 5 {Passo 2}**
-1. {Usuário clica sobre o ícone de edição referente a outro registro de Curso}
-2. {Sistema abre modal com as informações já cadastradas do Curso que está sendo editado}
-3. {Usuário altera as informações desejadas}
+**Alternativa ao passo 5 {Passo 1}**
+1. Usuário clica sobre o ícone de edição referente a um registro de Curso.
+2. Sistema abre modal com as informações já cadastradas do Curso que está sendo editado.
+3. Usuário altera as informações desejadas
 4. Usuário clica sobre botão salvar.
 5. Sistema valida os dados.
 6. Sistema salva as informações no banco de dados.
 7. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
 
-
+**Alternativa ao passo 5 {Passo 2}**
+1. Usuário clica sobre o ícone de exclusão referente a um registro de Curso.
+2. Sistema solicita confirmação de exclusão.
+3. Usuário clica sobre a opção "Confirmar".
+4. Sistema exclui registro do curso do banco de dados.
+5. Sistema notifica exclusão ao usuário.
 
 ### ESTRUTURA DE DADOS
 **{Curso}**
-1. {O}
-2. {Campo 2}
-3. {Campo 3}
+1. {IdCurso}
+2. {NomeCurso}
+3. {DescricaoCurso}
+4. {Turno}
 
 ### REGRAS DE NEGÓCIO
 1. {Regra 1}

@@ -2,7 +2,7 @@
 {CDU_001 Cadastro de Curso}
 
 ### DESCRIÇÃO
-Efetuar cadastro de cursos no sistema
+Efetuar cadastro de Cursos no sistema
 
 ### ATORES
 1. Secretário
@@ -14,15 +14,15 @@ Não há pré-condições para este caso de uso
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 
-3. Usuário clica sobre a opção "Cadastro de cursos"
-4. Sistema carrega tela com cursos cadastrados.
+3. Usuário clica sobre a opção "Cadastro de Cursos"
+4. Sistema carrega tela com Cursos cadastrados.
 5. Usuário clica sobre o ícone "Novo".
-6. Sistema abre Modal com formulário de cadastro de cursos.
-7. Usuário preenche as informações referentes ao curso.
+6. Sistema abre Modal com formulário de cadastro de Cursos.
+7. Usuário preenche as informações referentes ao Curso.
 8. Usuário clica sobre botão salvar.
 9. Sistema valida os dados.
 10. Sistema salva as informações no banco de dados.
-11. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
+11. Sistema notifica usuário de que o cadastro de Curso foi realizado com sucesso.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 3 - {Passo 1}**
@@ -40,13 +40,13 @@ Não há pré-condições para este caso de uso
 4. Usuário clica sobre botão salvar.
 5. Sistema valida os dados.
 6. Sistema salva as informações no banco de dados.
-7. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
+7. Sistema notifica usuário de que o cadastro de Curso foi realizado com sucesso.
 
 **Alternativa ao passo 5 {Passo 2}**
 1. Usuário clica sobre o ícone de exclusão referente a um registro de Curso.
 2. Sistema solicita confirmação de exclusão.
 3. Usuário clica sobre a opção "Confirmar".
-4. Sistema exclui registro do curso do banco de dados.
+4. Sistema exclui registro do Curso do banco de dados.
 5. Sistema notifica exclusão ao usuário.
 
 **Alternativa ao passo 7 {Passo 1}**

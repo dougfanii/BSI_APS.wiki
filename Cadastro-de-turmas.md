@@ -54,7 +54,7 @@ Efetuar cadastro de Turmas no sistema
 2. Sistema fecha modal.
 
 ### ESTRUTURA DE DADOS
-**Curso**
+**Turma**
 1. IdTurma
 2. Fk_IdCurso
 3. Ano

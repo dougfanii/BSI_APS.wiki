@@ -9,8 +9,7 @@ Efetuar cadastro de cursos no sistema
 
 ### PRÉ-CONDIÇÕES
 
-1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
-2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+Não há pré-condições para este caso de uso
 
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
@@ -55,14 +54,14 @@ Efetuar cadastro de cursos no sistema
 2. Sistema fecha modal.
 
 ### ESTRUTURA DE DADOS
-**{Curso}**
-1. {IdCurso}
-2. {NomeCurso}
-3. {DescricaoCurso}
-4. {Turno}
-5. {Duração}
+**Curso**
+1. IdCurso
+2. NomeCurso
+3. DescricaoCurso
+4. Turno
+5. Duração
 
 ### REGRAS DE NEGÓCIO
-1. {Campo obrigatórios: Nome do curso; Descrição do Curso, Turno; Duração (meses)}
-2. {Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados}
-2. {Duração só deve permitir valores numéricos}
+1. Campo obrigatórios: Nome do curso; Descrição do Curso, Turno; Duração (meses)
+2. Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados
+2. Duração só deve permitir valores numéricos

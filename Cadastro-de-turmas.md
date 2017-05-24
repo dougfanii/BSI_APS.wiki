@@ -2,7 +2,7 @@
 {CDU_002 Cadastro de Turma}
 
 ### DESCRIÇÃO
-Efetuar cadastro de turmas no sistema
+Efetuar cadastro de Turmas no sistema
 
 ### ATORES
 1. Secretário
@@ -14,15 +14,15 @@ Efetuar cadastro de turmas no sistema
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 
-3. Usuário clica sobre a opção "Cadastro de turmas"
-4. Sistema carrega tela com visualização das turmas cadastradas.
+3. Usuário clica sobre a opção "Cadastro de Turmas"
+4. Sistema carrega tela com visualização das Turmas cadastradas.
 5. Usuário clica sobre o ícone "Novo".
-6. Sistema abre Modal com formulário de cadastro de turmas.
-7. Usuário preenche as informações referentes a turma.
+6. Sistema abre Modal com formulário de cadastro de Turmas.
+7. Usuário preenche as informações referentes a Turma.
 8. Usuário clica sobre botão salvar.
 9. Sistema valida os dados.
 10. Sistema salva as informações no banco de dados.
-11. Sistema notifica usuário de que o cadastro de turmas foi realizado com sucesso.
+11. Sistema notifica usuário de que o cadastro de Turmas foi realizado com sucesso.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 3 - {Passo 1}**
@@ -40,13 +40,13 @@ Efetuar cadastro de turmas no sistema
 4. Usuário clica sobre botão salvar.
 5. Sistema valida os dados.
 6. Sistema salva as informações no banco de dados.
-7. Sistema notifica usuário de que a edição de turma foi realizada com sucesso.
+7. Sistema notifica usuário de que a edição de Turma foi realizada com sucesso.
 
 **Alternativa ao passo 5 {Passo 2}**
 1. Usuário clica sobre o ícone de exclusão referente a um registro de Turma.
 2. Sistema solicita confirmação de exclusão.
 3. Usuário clica sobre a opção "Confirmar".
-4. Sistema exclui registro da Turma do banco de dados.
+4. Sistema exclui registro de Turma do banco de dados.
 5. Sistema notifica exclusão ao usuário.
 
 **Alternativa ao passo 7 {Passo 1}**

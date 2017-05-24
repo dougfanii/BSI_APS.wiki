@@ -9,7 +9,7 @@ Efetuar cadastro de disciplinas no sistema
 
 ### PRÉ-CONDIÇÕES
 
-1. Ter realizado [CDU_002 Cadastro de Turmas](https://github.com/dougfanii/BSI_APS/wiki/Cadastro-de-turmas)
+1. Ter realizado [CDU_001 Cadastro de Curso](https://github.com/dougfanii/BSI_APS/wiki/Cadastro-de-cursos)
 
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
@@ -54,7 +54,7 @@ Efetuar cadastro de disciplinas no sistema
 2. Sistema fecha modal.
 
 ### ESTRUTURA DE DADOS
-**Curso**
+**Disciplina**
 1. IdDisciplina
 2. NomeDisciplina
 3. Fk_IdCurso

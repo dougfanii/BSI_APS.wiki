@@ -50,14 +50,19 @@ Efetuar cadastro de cursos no sistema
 4. Sistema exclui registro do curso do banco de dados.
 5. Sistema notifica exclusão ao usuário.
 
+**Alternativa ao passo 7 {Passo 1}**
+1. Usuário clica sobre o botão de fechar.
+2. Sistema fecha modal.
+
 ### ESTRUTURA DE DADOS
 **{Curso}**
 1. {IdCurso}
 2. {NomeCurso}
 3. {DescricaoCurso}
 4. {Turno}
+5. {Duração}
 
 ### REGRAS DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. {Campo obrigatórios: Nome do curso; Descrição do Curso, Turno; Duração (meses)}
+2. {Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados}
+2. {Duração só deve permitir valores numéricos}

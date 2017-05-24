@@ -26,15 +26,24 @@ Efetuar cadastro de cursos no sistema
 11. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
 
 ### FLUXO ALTERNATIVO
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 3 - {Passo 1}**
+1. {Usuário clica sobre outra opção de Cadastro}
+2. {Sistema carrega tela referente a opção selecionada}
 
-**Alternativa ao passo 2 {Passo 2}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 3 {Passo 2}**
+1. {Usuário clica em outro local diferente das opções de Cadastro}
+2. {Sistema esconde opções de cadastro}
+
+**Alternativa ao passo 5 {Passo 2}**
+1. {Usuário clica sobre o ícone de edição referente a outro registro de Curso}
+2. {Sistema abre modal com as informações já cadastradas do Curso que está sendo editado}
+3. {Usuário altera as informações desejadas}
+4. Usuário clica sobre botão salvar.
+5. Sistema valida os dados.
+6. Sistema salva as informações no banco de dados.
+7. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
+
+
 
 ### ESTRUTURA DE DADOS
 **{Curso}**

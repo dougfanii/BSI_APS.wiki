@@ -1,5 +1,5 @@
 ### NOME
-{CDU_007 Cadastro de responsável acadêmico}
+{CDU_006 Cadastro de responsável acadêmico}
 
 ### DESCRIÇÃO
 Efetuar cadastro de responsável acadêmico no sistema

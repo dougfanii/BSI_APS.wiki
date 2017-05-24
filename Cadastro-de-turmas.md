@@ -1,5 +1,5 @@
 ### NOME
-{CDU_002 Cadastro de Turma}
+{CDU_003 Cadastro de Turma}
 
 ### DESCRIÇÃO
 Efetuar cadastro de Turmas no sistema

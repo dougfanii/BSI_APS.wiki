@@ -1,8 +1,8 @@
 ### NOME
-{CDU_004 Cadastro de Aluno}
+{CDU_004 Cadastro de Alunos}
 
 ### DESCRIÇÃO
-Efetuar cadastro de alunos no sistema
+Efetuar cadastro de Alunos no sistema
 
 ### ATORES
 1. Secretário

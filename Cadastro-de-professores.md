@@ -9,6 +9,8 @@ Efetuar cadastro de professores no sistema
 
 ### PRÉ-CONDIÇÕES
 
+Não há pré-condições para este caso de uso
+
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 

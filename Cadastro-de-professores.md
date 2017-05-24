@@ -12,7 +12,7 @@ Efetuar cadastro de professores no sistema
 ### FLUXO PRINCIPAL
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 
-3. Usuário clica sobre a opção "Cadastro de professores"
+3. Usuário clica sobre a opção "Cadastro de Professores"
 4. Sistema carrega tela com visualização dos Professores cadastrados.
 5. Usuário clica sobre o ícone "Novo".
 6. Sistema abre Modal com formulário de cadastro de Professores.
@@ -52,7 +52,7 @@ Efetuar cadastro de professores no sistema
 2. Sistema fecha modal.
 
 ### ESTRUTURA DE DADOS
-**Curso**
+**Professor**
 1. IdProfessor
 2. NomeProfessor
 3. CpfProfessor

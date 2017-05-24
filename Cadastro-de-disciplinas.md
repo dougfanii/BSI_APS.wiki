@@ -1,5 +1,5 @@
 ### NOME
-{CDU_003 Cadastro de Disciplina}
+{CDU_002 Cadastro de Disciplina}
 
 ### DESCRIÇÃO
 Efetuar cadastro de disciplinas no sistema

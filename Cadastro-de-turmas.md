@@ -15,14 +15,14 @@ Efetuar cadastro de turmas no sistema
 1. Usuário clica sobre o item de menu "Cadastros"
 2. Sistema exibe opções do item de menu "Cadastros" 
 3. Usuário clica sobre a opção "Cadastro de turmas"
-4. Sistema carrega tela com cursos cadastrados.
+4. Sistema carrega tela com visualização das turmas cadastradas.
 5. Usuário clica sobre o ícone "Novo".
-6. Sistema abre Modal com formulário de cadastro de cursos.
-7. Usuário preenche as informações referentes ao curso.
+6. Sistema abre Modal com formulário de cadastro de turmas.
+7. Usuário preenche as informações referentes a turma.
 8. Usuário clica sobre botão salvar.
 9. Sistema valida os dados.
 10. Sistema salva as informações no banco de dados.
-11. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
+11. Sistema notifica usuário de que o cadastro de turmas foi realizado com sucesso.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 3 - {Passo 1}**
@@ -34,19 +34,19 @@ Efetuar cadastro de turmas no sistema
 2. {Sistema esconde opções de cadastro}
 
 **Alternativa ao passo 5 {Passo 1}**
-1. Usuário clica sobre o ícone de edição referente a um registro de Curso.
-2. Sistema abre modal com as informações já cadastradas do Curso que está sendo editado.
+1. Usuário clica sobre o ícone de edição referente a um registro de Turma.
+2. Sistema abre modal com as informações já cadastradas da Turma que está sendo editada.
 3. Usuário altera as informações desejadas
 4. Usuário clica sobre botão salvar.
 5. Sistema valida os dados.
 6. Sistema salva as informações no banco de dados.
-7. Sistema notifica usuário de que o cadastro de curso foi realizado com sucesso.
+7. Sistema notifica usuário de que a edição de turma foi realizada com sucesso.
 
 **Alternativa ao passo 5 {Passo 2}**
-1. Usuário clica sobre o ícone de exclusão referente a um registro de Curso.
+1. Usuário clica sobre o ícone de exclusão referente a um registro de Turma.
 2. Sistema solicita confirmação de exclusão.
 3. Usuário clica sobre a opção "Confirmar".
-4. Sistema exclui registro do curso do banco de dados.
+4. Sistema exclui registro da Turma do banco de dados.
 5. Sistema notifica exclusão ao usuário.
 
 **Alternativa ao passo 7 {Passo 1}**
@@ -55,13 +55,12 @@ Efetuar cadastro de turmas no sistema
 
 ### ESTRUTURA DE DADOS
 **Curso**
-1. IdCurso
-2. NomeCurso
-3. DescricaoCurso
+1. IdTurma
+2. Fk_IdCurso
+3. Ano
 4. Turno
-5. Duração
 
 ### REGRAS DE NEGÓCIO
-1. Campo obrigatórios: Nome do curso; Descrição do Curso, Turno; Duração (meses)
+1. Campo obrigatórios: Ano; Curso; Turno.
 2. Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados
-2. Duração só deve permitir valores numéricos
+2. Ano só deve permitir valores numéricos

@@ -62,6 +62,6 @@ Efetuar cadastro de Turmas no sistema
 5. Vagas
 
 ### REGRAS DE NEGÓCIO
-1. Campo obrigatórios: Ano; Curso; Turno.
+1. Campo obrigatórios: Ano; Curso; Turno; Vagas.
 2. Cadastro só poderá ser concluído se todos os campos obrigatórios tiverem sido informados
 2. Ano só deve permitir valores numéricos

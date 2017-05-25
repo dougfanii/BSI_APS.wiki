@@ -1,16 +1,13 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição de caso de uso}
+Efetua enturmação de alunos em turmas disponíveis.
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretário
+2. Coordenador
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter realizado [CDU Cadastrar Aluno](Cadastrar_Aluno)
+2. Ter realizado [CDU Cadastrar Turma](Cadastrar_Turma)
 
 ### FLUXO PRINCIPAL
 1. {Passo 1}

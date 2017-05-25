@@ -8,7 +8,7 @@ Efetua enturmação de alunos em turmas disponíveis.
 ### PRÉ-CONDIÇÕES
 1. Ter realizado [CDU Cadastrar Aluno](Cadastrar_Aluno)
 2. Ter realizado [CDU Cadastrar Turma](Cadastrar_Turma)
-
+## foo
 ### FLUXO PRINCIPAL
 1. Usuário acessa a tela de enturmação
 2. Sistema exibe a listagem de turmas do ano letivo atual (CODIGO, ENTURMADOS/LIMITE)
@@ -22,7 +22,7 @@ Efetua enturmação de alunos em turmas disponíveis.
 9. Sistema atualiza listagem de alunos na turma
 10. Usuário seleciona opção "Finalizar" 
 11. Sistema atualiza listagem de turmas com contadores
-
+[foo](#foo)
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 1 - {Passo 1}**
 1. {Passo 1}

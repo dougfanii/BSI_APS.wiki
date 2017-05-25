@@ -59,6 +59,7 @@ Efetuar cadastro de Turmas no sistema
 2. Fk_IdCurso
 3. Ano
 4. Turno
+5. Vagas
 
 ### REGRAS DE NEGÓCIO
 1. Campo obrigatórios: Ano; Curso; Turno.
